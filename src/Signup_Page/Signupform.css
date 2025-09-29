@@ -1,0 +1,357 @@
+.main-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.signup-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+.signup-form {
+  padding: 30px 25px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 400px;
+}
+.signup-title {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #111827;
+}
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+.form-group label {
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+}
+.form-input {
+  width: 100%;
+  padding: 12px 12px 12px 40px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  transition: border 0.2s;
+}
+.form-input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+}
+.signup-btn {
+  width: 100%;
+  padding: 12px;
+  background: var(--main-color);
+  color: var(--textcolor);
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+.signup-btn:hover {
+  opacity: 0.9;
+}
+.input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.input-icon {
+  position: absolute;
+  left: 12px;
+  color: #9ca3af;
+  font-size: 16px;
+}
+::placeholder {
+  padding-left: 30px;
+}
+.signup-footer {
+  margin-top: 20px;
+  text-align: center;
+}
+.footer-text {
+  font-size: 14px;
+  color: #374151;
+}
+.footer-link {
+  color: #2563eb;
+  font-weight: 500;
+  text-decoration: none;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+.footer-link:hover {
+  text-decoration: underline;
+}
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  font-size: 14px;
+  opacity: 0.9;
+}
+.welcome-title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.welcome-subtitle {
+  font-size: 14px;
+  opacity: 0.9;
+  margin-bottom: 20px;
+}
+.icon-box {
+  background-color: rgba(255, 255, 255, 0.15);
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 20px auto;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+}
+.welcome-container {
+  background: var(--main-color);
+  color:var(--textcolor);;
+  text-align: center;
+  font-family: "Arial", sans-serif;
+}
+@media (max-width: 480px) {
+  .signup-form {
+    padding: 20px 15px;
+  }
+
+  .signup-title {
+    font-size: 20px;
+  }
+
+  .form-input {
+    font-size: 13px;
+    padding: 10px;
+  }
+
+  .signup-btn {
+    font-size: 14px;
+    padding: 10px;
+  }
+  .welcome-container {
+    display: none;
+  }
+  .main-container {
+    display: flex;
+  }
+}
+.footer-small {
+  margin-top: 10px;
+  font-size: 12px;
+  color: #6b7280;
+}
+.input-btnwrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.btninput-icon {
+  position: absolute;
+  left: 240px;
+  color: var(--textcolor);
+  font-size: 16px;
+}
+.log-container {
+  margin: auto;
+}
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 50px; /* shorter width */
+  height: 24px; /* shorter height */
+}
+
+/* Hide default checkbox */
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* Slider background */
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background:linear-gradient(135deg, #DAFF7D , #B2EE9B); /* Default (left side) */
+  transition: 0.4s;
+  border-radius: 24px; /* rounder */
+}
+
+/* Circle knob */
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 18px;
+  width: 18px;
+  left: 3px;
+  bottom: 3px;
+  background-color:white ;
+  transition: 0.4s;
+  border-radius: 50%;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); /* more realistic knob */
+}
+
+/* Checked state (right side = blue) */
+input:checked + .slider {
+  background:  linear-gradient(135deg, #4f46e5, #a855f7);
+}
+
+input:checked + .slider:before {
+  transform: translateX(26px);
+}
+
+
+
+
+
+
+
+
+
+body {
+  background-color: #f9fafb;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 2rem;
+}
+
+.section {
+  margin-bottom: 4rem;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color:var(--main-color);
+  margin-bottom: 1rem;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.paragraph {
+  line-height: 1.6;
+  max-width: 800px;
+  margin: auto;
+}
+
+.mission {
+  background: var(--main-color);
+  color: var(--textcolor);
+  padding: 1rem 2rem;
+  border-radius: 1rem;
+  margin-top: 1rem;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.service-card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.icon {
+  color: #4f46e5;
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.why-card {
+  background: #eef2ff;
+  padding: 1rem;
+  border-radius: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.3s ease;
+}
+
+.why-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.process-list {
+  max-width: 500px;
+  margin: auto;
+  padding-left: 1.5rem;
+}
+
+.contact-section {
+  background:var(--main-color);
+  color: var(--textcolor);
+  padding: 2rem;
+  border-radius: 1rem;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.pages-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+}
+
+.pages-grid li {
+  background: #f3f4f6;
+  padding: 1rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
